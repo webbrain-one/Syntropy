@@ -1,3 +1,5 @@
+
+
 # Syntropy (太和)
 
 ![Syntropy Preview](docs/assets/preview.png)
@@ -49,7 +51,7 @@ Syntropy 摒弃了枯燥的日志后台，通过 **React-Phaser Bridge** 模式�
 *   **标准生命周期**: `Idle` (空闲) -> `Thinking` (推理中) -> `Acting` (执行工具) -> `Waiting` (等待审批) -> `Sleeping` (休眠)。
 
 ### 5. 人机协同”御批”协议 (Human-in-the-loop Protocol)
-针对 Agent 自主行动带来的安全风险，我们设计了沉浸式的 **”天牢” (Jail)** 与 **”御批” (Imperial Decree)** 机制。
+针对 Agent 自主行动带来的安全风险，我们设计了沉浸式的 **“**"天牢" (Jail)** 与 / **"御批" (Imperial Decree)** 机制。
 
 *   **风险分级拦截**: 系统内核会对所有工具调用进行风险评估。一旦 Agent 试图执行高风险操作（如删除文件、大额转账），其状态会立即被挂起 (`WAITING_FOR_HUMAN`)，并被投入”天牢”。
 *   **人机协同**: 管理者（皇帝）需通过”御批”弹窗审查 Agent 的操作意图。批准后，Agent 将被释放并继续执行；驳回后，Agent 将修正其行为。
@@ -162,7 +164,7 @@ Syntropy 采用现代化的全栈架构，确保高性能与可扩展性：
 
    **终端 2: 启动前端** (Port: 5173)
    ```bash
-   npm run dev
+   pnpm dev
    ```
 
 5. **访问系统**
